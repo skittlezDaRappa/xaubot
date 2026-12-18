@@ -1,18 +1,18 @@
 {
   "initialized": true,
-  "bias": "Bullish",
+  "bias": "Bearish",
   "active_setup": {
-    "direction": "LONG",
-    "anchor_time": 1797526,
-    "near_edge": 3722.10009765625,
-    "entry": 3711.10009765625,
-    "sl": 3698.558351377864,
-    "tp": 3744.5,
-    "risk": 12.5417462783862,
-    "rr": 2.6630982322860155,
-    "lots": 0.07,
+    "direction": "SHORT",
+    "anchor_time": 1797541,
+    "near_edge": 3718.0,
+    "entry": 3720.6500244140625,
+    "sl": 3724.8148378650644,
+    "tp": 3698.699951171875,
+    "risk": 4.164813451001919,
+    "rr": 5.270361686165565,
+    "lots": 0.24,
     "status": "PENDING",
-    "last_checked": 1797546041.5808523
+    "last_checked": 1797557657.3871942
   },
-  "last_run_utc": "2026-12-17T22:20:41.580875+00:00"
+  "last_run_utc": "2026-12-18T01:34:17.387220+00:00"
 }
